@@ -1,0 +1,15 @@
+{
+  "name": "diagram-motion",
+  "owner": {
+    "name": "Hussein Firas",
+    "url": "https://github.com/hussein-firas"
+  },
+  "description": "The Diagram Motion plugin: architecture diagrams built and animated by Claude in the Diagram Motion app.",
+  "plugins": [
+    {
+      "name": "diagram-motion",
+      "source": "./",
+      "description": "Architecture diagrams that look like the real stack, animated step by step."
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "name": "diagram-motion",
   "displayName": "Diagram Motion",
-  "version": "0.1.0",
-  "description": "Design architecture diagrams and animate how they behave, drawn live in the Diagram Motion app.",
+  "version": "0.1.12",
+  "description": "Design architecture diagrams that look like the real stack and animate how they behave, drawn live in the Diagram Motion app.",
   "author": {
     "name": "Hussein Firas",
     "url": "https://github.com/hussein-firas"
@@ -10,5 +10,17 @@
   "homepage": "https://diagram-motion.dev",
   "repository": "https://github.com/hussein-firas/diagram-motion-plugin",
   "license": "MIT",
-  "keywords": ["architecture", "diagrams", "animation", "infrastructure"]
+  "keywords": [
+    "architecture",
+    "diagrams",
+    "animation",
+    "infrastructure",
+    "cloud",
+    "kubernetes"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://diagram-motion.dev/docs",
+  "supportUrl": "https://diagram-motion.dev/support",
+  "privacyPolicyUrl": "https://diagram-motion.dev/privacy",
+  "termsOfServiceUrl": "https://diagram-motion.dev/terms"
 }
