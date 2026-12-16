@@ -7,7 +7,7 @@ Design architecture diagrams that look like the real stack, and animate how they
 In Claude Code:
 
 ```
-/plugin install diagram-motion --marketplace hussein-firas/diagram-motion-plugin
+/plugin install diagram-motion --marketplace Diagram-Motion/diagram-motion-plugin
 ```
 
 Then run `/mcp` and sign in to Diagram Motion with your email.
