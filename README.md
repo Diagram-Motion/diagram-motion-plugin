@@ -2,15 +2,9 @@
 
 Design architecture diagrams that look like the real stack, and animate how they behave step by step: a request, a login, a failover, an autoscale. Claude builds in the diagram you have open in the [Diagram Motion](https://diagram-motion.dev) app, and you watch it draw.
 
-## Install
+## Getting it
 
-In Claude Code:
-
-```
-/plugin install diagram-motion --marketplace Diagram-Motion/diagram-motion-plugin
-```
-
-Then run `/mcp` and sign in to Diagram Motion with your email.
+Add Diagram Motion from the plugin directory in Claude. The first time Claude uses it, it asks you to sign in to Diagram Motion with your email.
 
 ## What you need
 
@@ -24,13 +18,13 @@ Then run `/mcp` and sign in to Diagram Motion with your email.
 
 ## What it sends where
 
-The plugin runs nothing on your computer. Claude calls the connector at `https://mcp.diagram-motion.dev/mcp`, which runs the diagram tools and asks your signed-in Diagram Motion app (or browser tab) for the diagram over its own connection. The diagram is not stored on Diagram Motion's servers. The connector keeps the location of the diagram Claude is working on, which page, and counts of requests for rate limits. Claude sees the diagram content its tools return. Vendor icon packs are downloaded from the vendor only after you agree to the vendor's terms in the chat. Details: [privacy](https://diagram-motion.dev/privacy).
+The plugin runs nothing on your computer. Claude calls the connector at `https://mcp.diagram-motion.dev/mcp`, which runs the diagram tools and asks your signed-in Diagram Motion app (or browser tab) for the diagram over its own connection. The diagram is not stored on Diagram Motion's servers. The connector keeps the location of the diagram Claude is working on, which page, and counts of requests for rate limits. Claude sees the diagram content its tools return. Vendor icon packs are fetched from the vendor only after you agree to the vendor's terms in the chat. Details: [privacy](https://diagram-motion.dev/privacy).
 
 You can remove Claude's access at any time in the app: Account, AI apps with access, Remove.
 
 ## Without an account
 
-The desktop app works without signing in. Its Connect panel installs a local version of this plugin that runs the same tools on your computer instead of the connector.
+The desktop app works without signing in. Its Connect panel adds a local version of this plugin that runs the same tools on your computer instead of the connector.
 
 ## Help
 
