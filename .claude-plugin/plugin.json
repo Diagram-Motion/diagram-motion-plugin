@@ -18,7 +18,7 @@
     "cloud",
     "kubernetes"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://diagram-motion.dev/docs",
   "supportUrl": "https://diagram-motion.dev/support",
   "privacyPolicyUrl": "https://diagram-motion.dev/privacy",
