@@ -1,7 +1,7 @@
 {
   "name": "diagram-motion",
   "displayName": "Diagram Motion",
-  "version": "0.1.15",
+  "version": "0.1.18",
   "description": "Design architecture diagrams that look like the real stack and animate how they behave, drawn live in the Diagram Motion app.",
   "author": {
     "name": "Diagram Motion",
